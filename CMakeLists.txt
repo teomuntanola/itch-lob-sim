@@ -39,6 +39,9 @@ add_executable(gen_synthetic tools/gen_synthetic.cpp)
 add_executable(queue_study tools/queue_study.cpp)
 target_link_libraries(queue_study PRIVATE itchsim)
 
+add_executable(l2_study tools/l2_study.cpp)
+target_link_libraries(l2_study PRIVATE itchsim)
+
 enable_testing()
 add_executable(itch_tests tests/test_main.cpp)
 target_link_libraries(itch_tests PRIVATE itchsim)
@@ -47,3 +50,7 @@ add_test(NAME itch_tests COMMAND itch_tests)
 add_executable(queue_tests tests/test_queue.cpp)
 target_link_libraries(queue_tests PRIVATE itchsim)
 add_test(NAME queue_tests COMMAND queue_tests)
+
+add_executable(l2_tests tests/test_l2.cpp)
+target_link_libraries(l2_tests PRIVATE itchsim)
+add_test(NAME l2_tests COMMAND l2_tests)
